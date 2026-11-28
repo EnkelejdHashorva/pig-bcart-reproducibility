@@ -1,0 +1,28 @@
+name: Expand review materials
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/unpack-review-materials.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Expand checked transfer bundle
+        run: |
+          unzip -q pig-bcart-review-materials.zip
+          rm pig-bcart-review-materials.zip
+          sha256sum -c MANIFEST.sha256
+      - name: Commit repository contents
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Add review-stage reproducibility materials"
+          git push
