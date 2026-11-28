@@ -1,0 +1,310 @@
+{
+  "target_size": 4,
+  "grid_sizes": [
+    6,
+    10,
+    21,
+    54,
+    24,
+    10,
+    2,
+    98,
+    19
+  ],
+  "feature_names": [
+    "Area",
+    "VehPower",
+    "VehAge",
+    "DrivAge",
+    "BonusMalus",
+    "VehBrand",
+    "VehGas",
+    "logDensity",
+    "Region"
+  ],
+  "tree": {
+    "j": 4,
+    "covariate": "BonusMalus",
+    "cut": 55.0,
+    "cut_hex": "0x1.b800000000000p+5",
+    "left": {
+      "j": 7,
+      "covariate": "logDensity",
+      "cut": 6.413458957167357,
+      "cut_hex": "0x1.9a761c8ed1698p+2",
+      "left": {
+        "j": 2,
+        "covariate": "VehAge",
+        "cut": 13.0,
+        "cut_hex": "0x1.a000000000000p+3",
+        "left": {
+          "j": 0,
+          "covariate": "Area",
+          "cut": 3.0,
+          "cut_hex": "0x1.8000000000000p+1",
+          "left": {
+            "j": 8,
+            "covariate": "Region",
+            "cut": 14.0,
+            "cut_hex": "0x1.c000000000000p+3",
+            "left": {
+              "leaf": 0
+            },
+            "right": {
+              "leaf": 1
+            }
+          },
+          "right": {
+            "j": 6,
+            "covariate": "VehGas",
+            "cut": 1.0,
+            "cut_hex": "0x1.0000000000000p+0",
+            "left": {
+              "leaf": 2
+            },
+            "right": {
+              "j": 8,
+              "covariate": "Region",
+              "cut": 13.0,
+              "cut_hex": "0x1.a000000000000p+3",
+              "left": {
+                "leaf": 3
+              },
+              "right": {
+                "leaf": 4
+              }
+            }
+          }
+        },
+        "right": {
+          "leaf": 5
+        }
+      },
+      "right": {
+        "j": 2,
+        "covariate": "VehAge",
+        "cut": 18.0,
+        "cut_hex": "0x1.2000000000000p+4",
+        "left": {
+          "j": 8,
+          "covariate": "Region",
+          "cut": 8.0,
+          "cut_hex": "0x1.0000000000000p+3",
+          "left": {
+            "leaf": 6
+          },
+          "right": {
+            "j": 6,
+            "covariate": "VehGas",
+            "cut": 1.0,
+            "cut_hex": "0x1.0000000000000p+0",
+            "left": {
+              "j": 3,
+              "covariate": "DrivAge",
+              "cut": 55.0,
+              "cut_hex": "0x1.b800000000000p+5",
+              "left": {
+                "leaf": 7
+              },
+              "right": {
+                "leaf": 8
+              }
+            },
+            "right": {
+              "leaf": 9
+            }
+          }
+        },
+        "right": {
+          "leaf": 10
+        }
+      }
+    },
+    "right": {
+      "j": 3,
+      "covariate": "DrivAge",
+      "cut": 41.0,
+      "cut_hex": "0x1.4800000000000p+5",
+      "left": {
+        "j": 8,
+        "covariate": "Region",
+        "cut": 2.0,
+        "cut_hex": "0x1.0000000000000p+1",
+        "left": {
+          "leaf": 11
+        },
+        "right": {
+          "j": 4,
+          "covariate": "BonusMalus",
+          "cut": 81.0,
+          "cut_hex": "0x1.4400000000000p+6",
+          "left": {
+            "j": 2,
+            "covariate": "VehAge",
+            "cut": 14.0,
+            "cut_hex": "0x1.c000000000000p+3",
+            "left": {
+              "j": 0,
+              "covariate": "Area",
+              "cut": 4.0,
+              "cut_hex": "0x1.0000000000000p+2",
+              "left": {
+                "j": 4,
+                "covariate": "BonusMalus",
+                "cut": 58.0,
+                "cut_hex": "0x1.d000000000000p+5",
+                "left": {
+                  "leaf": 12
+                },
+                "right": {
+                  "j": 3,
+                  "covariate": "DrivAge",
+                  "cut": 33.0,
+                  "cut_hex": "0x1.0800000000000p+5",
+                  "left": {
+                    "leaf": 13
+                  },
+                  "right": {
+                    "leaf": 14
+                  }
+                }
+              },
+              "right": {
+                "j": 5,
+                "covariate": "VehBrand",
+                "cut": 7.0,
+                "cut_hex": "0x1.c000000000000p+2",
+                "left": {
+                  "j": 6,
+                  "covariate": "VehGas",
+                  "cut": 1.0,
+                  "cut_hex": "0x1.0000000000000p+0",
+                  "left": {
+                    "leaf": 15
+                  },
+                  "right": {
+                    "leaf": 16
+                  }
+                },
+                "right": {
+                  "leaf": 17
+                }
+              }
+            },
+            "right": {
+              "j": 4,
+              "covariate": "BonusMalus",
+              "cut": 58.0,
+              "cut_hex": "0x1.d000000000000p+5",
+              "left": {
+                "leaf": 18
+              },
+              "right": {
+                "leaf": 19
+              }
+            }
+          },
+          "right": {
+            "j": 5,
+            "covariate": "VehBrand",
+            "cut": 3.0,
+            "cut_hex": "0x1.8000000000000p+1",
+            "left": {
+              "leaf": 20
+            },
+            "right": {
+              "j": 4,
+              "covariate": "BonusMalus",
+              "cut": 100.0,
+              "cut_hex": "0x1.9000000000000p+6",
+              "left": {
+                "j": 2,
+                "covariate": "VehAge",
+                "cut": 11.0,
+                "cut_hex": "0x1.6000000000000p+3",
+                "left": {
+                  "leaf": 21
+                },
+                "right": {
+                  "leaf": 22
+                }
+              },
+              "right": {
+                "j": 3,
+                "covariate": "DrivAge",
+                "cut": 28.0,
+                "cut_hex": "0x1.c000000000000p+4",
+                "left": {
+                  "leaf": 23
+                },
+                "right": {
+                  "j": 4,
+                  "covariate": "BonusMalus",
+                  "cut": 106.0,
+                  "cut_hex": "0x1.a800000000000p+6",
+                  "left": {
+                    "leaf": 24
+                  },
+                  "right": {
+                    "leaf": 25
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "right": {
+        "j": 4,
+        "covariate": "BonusMalus",
+        "cut": 106.0,
+        "cut_hex": "0x1.a800000000000p+6",
+        "left": {
+          "j": 4,
+          "covariate": "BonusMalus",
+          "cut": 62.0,
+          "cut_hex": "0x1.f000000000000p+5",
+          "left": {
+            "leaf": 26
+          },
+          "right": {
+            "j": 4,
+            "covariate": "BonusMalus",
+            "cut": 64.0,
+            "cut_hex": "0x1.0000000000000p+6",
+            "left": {
+              "j": 2,
+              "covariate": "VehAge",
+              "cut": 7.0,
+              "cut_hex": "0x1.c000000000000p+2",
+              "left": {
+                "leaf": 27
+              },
+              "right": {
+                "leaf": 28
+              }
+            },
+            "right": {
+              "j": 5,
+              "covariate": "VehBrand",
+              "cut": 3.0,
+              "cut_hex": "0x1.8000000000000p+1",
+              "left": {
+                "leaf": 29
+              },
+              "right": {
+                "leaf": 30
+              }
+            }
+          }
+        },
+        "right": {
+          "leaf": 31
+        }
+      }
+    }
+  },
+  "data_sha256": "d6b23872f97e7297e51bc63ef58319e6a187bf1986b727ae06068d23408ada4a",
+  "archived_fixed_nll": 0.15930342654950322,
+  "counts_sha256": "5ce9745aa4978be4a0824189d713f8a32dbd4b130620b25252cf42749e6a4aaf"
+}

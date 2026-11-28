@@ -1,0 +1,71 @@
+# sha256 of every file in this archive.
+#
+# Generated from the assembled tree and checked against it. Verify with:
+#     sha256sum -c MANIFEST.sha256
+# run from the archive root. Lines beginning with # are ignored.
+#
+# NOT listed, deliberately:
+#   freMTPL2freq.csv  public, redistributed by its maintainers, 44 MB.
+#                     Identified in DATA.md by source and SHA-256
+#                     626a19a88e0afdad2572597a23d7ecc1e7e6b2b2c008cdba590848aed6f6a1ac
+#                     and checked for content by splits/verify_data.py.
+#   figures/          empty; FIG_DIR target for regenerated figures.
+#
+# code/requirements.txt differs from the upstream snapshot: see README.md
+# correction 1. For this public release, prepare_data.py and run_reps_v5.sh
+# also use portable input paths instead of author-specific local defaults.
+#
+7f6b90a7fa3b521886650d8477bc2b27b3a5c79572d49c20b13a341a8919d5da  DATA.md
+6cb8885c89cd3edabac12b187498390a23811443056952c8598612ad41d21ed4  ENVIRONMENT.md
+0ef5bf4952e4a92ca24f0c25241604fd67d4237bd0cbf1fa06899035c6526c9a  OUTPUT_MAP.md
+36c408d2051a06d232d09fa32cc88bd90ad56340d22b6178c0ac60bc3b240e1c  README.md
+35f31fc9a9ac7344cdedccec2c5ad9a39c7f4a175535eb7f53ef27a6407bffc5  RUN.md
+ef0d9d5b2e80097ed93c8ae360b90aa7fe16dce2f3583f64266ec9067d531500  code/make_figures_v3.py
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  code/pigbcart/__init__.py
+2d83165826a72afdf6bae671b464eaeccd1aee9f58a59594e9e30638b2efe603  code/pigbcart/dgp.py
+e1ce6cc4bb08b9da5397527d5923b91f6c94e54285ad1693aee71ba69d607b9f  code/pigbcart/leaves.py
+2271c7297373ef4f1a6f7d5be118e3169f61e27c124129df827fd35033cb1ce8  code/pigbcart/mcmc.py
+f6da5efe24b41cf9045e6770beea051dd9ce3e8a6f96c4118495ebe91b45b60c  code/pigbcart/metrics.py
+fd9621e55d79249b8e29c48e2cdc1695a1397baf951c9aa640362fb9be33b752  code/pigbcart/rng.py
+772aa7ab8c59a1a57cf1f6e7a13a2851103e3ae707c6102d0003a9f82827140c  code/pigbcart/tree.py
+9b3777e7a5df9bff2eca4f6041cebe8db002f0558cd5c6b71b949ebb2b642787  code/portfolio_numbers.py
+9f7ee706adcee83826a70bab43fbd0ecef035bb33d0151d9327da7a741386d31  code/prepare_data.py
+86a732a330296b1a793fba3a57b72ea013add9c5ced5619fbf2179379bede8e8  code/requirements.txt
+70a3413208cbb6e1c84ba7078f8ccc304ae32b4dc50e4b5123e20f13a0be067c  code/run_data.py
+1046e4006a72eb8e3945ad09bbcb9752293931df552f783619d9ad90a425825a  code/run_reps_v5.sh
+b22fa6f354f85ef0a8d59a4279db59529cd54dba415a777dc31d8923d802605d  code/tests/test_leaves.py
+9b89c37fcff684774cc5de6473c7b607e1094c616076e39af37b228c9b71daab  code/tests/test_mcmc.py
+7c9b26d6859a07996a2747e858641f8fbf660b2de758f1ad3030437584841072  code/tests/test_regressions_v5.py
+d66f88ff142b281ace433375dfee8ee9c949b5ef779fb16915d7bc9b40d3cb9f  code/tests/test_rng.py
+c3a4d8ea6082db7624ae4ec680276f6b79a40c002b7d32e1fde14688f3419838  code/tests/test_truncation.py
+e758ea1e9aadeb5c4c000821be1580acb52f3679ff9e53e14d94aef6191365d5  paper/fig_exposure_reference.pdf
+1d45f6de2b1a298d526b156ab029a9239848ba58024311240147a48f1d1ad1a1  paper/minimal_counts.csv
+154b2c6fb1bf9e89fcd3ed6a4431ca88f2cc318fe766c4278735c279e4d9b716  paper/minimal_counts.py
+e58b6bb81e3a96aca971326bf81c0e47de9d3a2056b337aced5aeaa0b9e4ed7d  results/data_mtpl_r1.npz
+29dce3cc075c807c1cde19aa4429a47a004c5a4bd86e559d62acbe147c3994c7  results/leafwise_data_v5_r1.csv
+31a81987c078e0b3e8dcb1745c1fe1b84da64d8a8242f9dfe2302f47bf777ab9  results/leafwise_data_v5_r2.csv
+52c1142646e25dd3781de65f1d8ba2ef87e03beaa965d32caebdc221f9b58817  results/leafwise_data_v5_r3.csv
+4f00d4724db72257ea425a84afe7c1743595d0244dc269d5b54e4733482b9594  results/pairwise_data_v5_fy1.csv
+8023f85b9eceb89af5f9220bb71fe2eb0b5379ec2d108305b44745b8ff980b87  results/pairwise_data_v5_fy2.csv
+3af67f078bc8b9443ff8d4325cfd7a8ecd01c8836a58114f2af46ca89ab63dca  results/pairwise_data_v5_fy3.csv
+0a717c717df76f09cc19ac602c487199434cfc04635203067c4c3bb003542ac8  results/pairwise_data_v5_r1.csv
+a8cfc708b1259558a339dba9041381b3c0539c73e907d75920e4e5b525d445e8  results/pairwise_data_v5_r2.csv
+0b0aa017bce0637c2ad810642e42d6a8d755691ce60234313d7cec8237d9bde0  results/pairwise_data_v5_r3.csv
+91c98677048357ebd8d0bce344423ca8a788c0b5cb559758cdec462376715545  results/results_data_v5_fy1.csv
+0282c84e316d4422070b3207a03146a913ce20557cd5aee11db709b51fa4226d  results/results_data_v5_fy2.csv
+9b102dc70084f9acfcc223dfb11ce0f5ce86e00458ea6c6bc0cd3f52ff5da422  results/results_data_v5_fy3.csv
+96ce27fbab07e712345863d6047d4b5d341023f7dcf6dd00e18e50e7ac090ceb  results/results_data_v5_r1.csv
+a9d329aebaccf0b1fb4501c361da7198a2eb503966deb5d34516defa826aa5f7  results/results_data_v5_r2.csv
+a903a1dd0615109e17fd84d311f08e5f162e117d2dd6fdd61f37c90170ba27ce  results/results_data_v5_r3.csv
+959512d713fdf5d25e070151cf1c14f37acacb3b6a8eb1fc6fe68ee96d0d8a85  splits/export_split_indices.py
+6203c468d15be50006c1818974f6dd2117416be60ef8e48bbc6cfcde6d329324  splits/make_fingerprints.py
+96a788f5683eb9f710e05d2c3802a635149ad16c6d1395e91599436dcea45629  splits/seq_checksum.py
+b54722f5f64d8100f367584309fa542e6ae911cabdfb2cb79b286d1e98cda57a  splits/split_fingerprints.csv
+20b79d31fc407204c82da71d4c3d3d025b72e73e9b5ba11665fbe0ad7d245c00  splits/split_fy1_test_rows.csv.gz
+d374d86bf5f52e05a21453a535c48eeb5e573edc4a5274e4a84afbb0104a19ad  splits/split_fy2_test_rows.csv.gz
+7a2c4b5a694457c06ede39c17a84357d4c096d51019c4b21abab4cf9f0a227ec  splits/split_fy3_test_rows.csv.gz
+d3b831f0bba689c567fb4ccd94a0c75b4d43824706fc536615fa48c4bed31497  splits/split_manifest.csv
+bbbfd619f74988452174dc187916d2a9f055a5368b03c161de750f425cfd9b62  splits/split_r1_test_rows.csv.gz
+ef175b79b8a156d9939da142157c7e1315aeaa7c6b167e893873ba706269dd94  splits/split_r2_test_rows.csv.gz
+5643bd48caf87db45a966ba791e9efaa5fa1a35b2cf903948dce7086166becb9  splits/split_r3_test_rows.csv.gz
+eadf006dceee512f071672abe6f20f43761d5e5231ef4e66b8b60b45d86448d9  splits/verify_data.py

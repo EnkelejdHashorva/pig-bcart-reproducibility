@@ -1,0 +1,7 @@
+tag,seed,n_rows,n_train,n_test,file,sha256_16
+r1,101,677991,610192,67799,split_r1_test_rows.csv.gz,bbbfd619f7498845
+r2,102,677991,610192,67799,split_r2_test_rows.csv.gz,ef175b79b8a156d9
+r3,103,677991,610192,67799,split_r3_test_rows.csv.gz,5643bd48caf87db4
+fy1,101,169340,152406,16934,split_fy1_test_rows.csv.gz,20b79d31fc407204
+fy2,102,169340,152406,16934,split_fy2_test_rows.csv.gz,d374d86bf5f52e05
+fy3,103,169340,152406,16934,split_fy3_test_rows.csv.gz,7a2c4b5a694457c0

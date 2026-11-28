@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: >-
+  This is a review-stage code and data supplement. If you use these materials,
+  please cite this repository and the accompanying manuscript.
+title: >-
+  Reproducibility materials for Poisson--inverse Gaussian leaves for Bayesian
+  CART claims-frequency models
+version: 1.0-review
+date-released: 2026-11-28
+authors:
+  - family-names: Hashorva
+    given-names: Enkelejd
+  - family-names: Murillo Hernández
+    given-names: Maria F.
+repository-code: https://github.com/EnkelejdHashorva/pig-bcart-reproducibility
+license: MIT

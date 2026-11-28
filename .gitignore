@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.so
+*.o
+.DS_Store
+.Rhistory
+.RData
+freMTPL2freq.csv
+mmc2.csv
+*.zip
+individual.csv.gz
+generated/
